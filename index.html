@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Tatkal Ticket Booking Form </title>
+  <title> Ticket Booking Form </title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -16,7 +16,7 @@
     <div>
       <h1>Tatkal Ticket Booking</h1>
       <p>Fill the form — we will process your booking and contact you shortly</p>
-      <span class="badge">⚡ Tatkal &amp; Government Forms</span>
+      <span class="badge">⚡ Ticket Booking &amp; Government Forms</span>
     </div>
   </div>
 
@@ -87,11 +87,11 @@
     <div class="class-selector">
       <div class="class-btn selected" id="btn-3AC" onclick="selectClass('3AC')">
         3AC
-        <span class="charge">+ ₹350 Tatkal Charge</span>
+        <span class="charge"> Tatkal </span>
       </div>
       <div class="class-btn" id="btn-SL" onclick="selectClass('SL')">
         Sleeper (SL)
-        <span class="charge">+ ₹400 Tatkal Charge</span>
+        <span class="charge">Tatkal</span>
       </div>
     </div>
   </div>
@@ -100,7 +100,7 @@
   <div class="price-info">
     <div class="price-row header">
       <span>Our Tatkal Service Charge</span>
-      <span id="charge-amount">₹350 extra</span>
+      <span id="charge-amount">XXXX</span>
     </div>
     <div class="price-row">
       <span>Class Selected</span>
@@ -113,15 +113,87 @@
   </div>
 
   <!-- ===== REFUND NOTE ===== -->
-  <div class="refund-note">
-    <span class="refund-icon">🔒</span>
-    <div>
-      <strong>100% Refund Guarantee</strong>
-      If your Tatkal ticket is <u>not confirmed</u>, your complete payment will be
-      refunded within <strong>1 to 2 hours</strong>. No questions asked.
-    </div>
-  </div>
 
+
+
+<div class="refund-note">
+  <span class="refund-icon">⚠️</span>
+
+  <div>
+    <h3>Important Notice – Tatkal Booking</h3>
+
+    <p><strong>1. Tatkal Booking Disclaimer</strong></p>
+    <p>
+      Tatkal ticket confirmation is not guaranteed.
+      If your journey is urgent, we recommend booking
+      directly at an authorized railway reservation counter.
+    </p>
+
+    <p><strong>2. Required Documents</strong></p>
+    <p>
+      Please provide valid identification details only
+      if required under the applicable railway booking rules.
+    </p>
+
+    <p><strong>3. Personal IRCTC ID Disclaimer</strong></p>
+    <p>
+      We do not use our personal IRCTC account for
+      customer bookings. Bookings must follow the
+      authorized railway booking process.
+    </p>
+
+    <p class="note">
+      <strong>Note:</strong> Ticket availability and confirmation
+      depend on Indian Railways rules and seat availability.
+    </p>
+  </div>
+</div>
+
+
+
+
+
+
+
+<div class="refund-note">
+  <span class="refund-icon">🔒</span>
+  <div>
+    <h3>Important Notice – Tatkal Booking Assistance</h3>
+
+    <p>
+      <strong>1. Ticket Confirmation:</strong>
+      Tatkal ticket confirmation is not guaranteed.
+      It depends on railway seat availability.
+    </p>
+
+    <p>
+      <strong>2. Refund Policy:</strong>
+      If your ticket is not confirmed, 100% of the
+      service fee paid to us will be refunded within
+      2 hours.
+    </p>
+
+    <p>
+      <strong>3. Booking Assistance:</strong>
+      We help customers who do not know how to book
+      Tatkal tickets themselves.
+    </p>
+
+    <p>
+      <strong>4. Important:</strong>
+      We are not an authorized IRCTC agent.
+      For urgent travel, please visit an authorized
+      railway reservation counter.
+    </p>
+
+    <p class="note">
+      <strong>Note:</strong> Ticket booking is subject to
+      Indian Railways rules and availability.
+    </p>
+  </div>
+</div>
+
+ 
   <!-- ===== SUBMIT BUTTON ===== -->
   <button class="submit-btn" id="submitBtn" onclick="submitForm()">
     <svg viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
@@ -137,7 +209,7 @@
   </div>
 
  <div class="footer">
-  Powered by <span>Tatkal Ticket Form </span><br>
+  Powered by <span>Ticket Form </span><br>
   Developed by <strong>Rahul Kumar</strong>
    <br>This Is Demo Project
 </div>
@@ -151,7 +223,7 @@
     selectedClass = cls;
     document.querySelectorAll('.class-btn').forEach(b => b.classList.remove('selected'));
     document.getElementById('btn-' + cls).classList.add('selected');
-    document.getElementById('charge-amount').textContent = cls === '3AC' ? '₹350 extra' : '₹400 extra';
+    document.getElementById('charge-amount').textContent = cls === '3AC' ? 'XXXXX' : 'XXXXX';
     document.getElementById('class-label').textContent = cls;
   }
 
@@ -189,7 +261,7 @@
       return;
     }
 
-    const charge = selectedClass === '3AC' ? 'Rs.350' : 'Rs.400';
+    const charge = selectedClass === '3AC' ? 'Rs.500' : 'Rs.600';
 
     const msg =
 `🚆 *New Tatkal Booking Request*
